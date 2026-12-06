@@ -26,8 +26,8 @@
     "deduplication": "event_id = activation-session ID + ':' + decimal sequence; retries retain original IDs and do not increment counters",
     "event_type": "ui.activate",
     "identity": "random document activation-session IDs are not people, accounts, leads, or unique visitors",
+    "internal_access": "summary and schema require an authenticated internal account; raw event/session IDs remain in owner-local exports",
     "privacy": "no IP addresses, user agents, referrers, input values, labels, URL queries, or URL fragments are persisted",
-    "public_summary": "aggregates only; raw event/session IDs remain in local owner exports",
     "receipt_time": "UTC collector receipt time; used for summary windows",
     "source_verification": "the browser filters isTrusted activations; server schema, identity, and origin checks are not cryptographic proof of human interaction"
   }
