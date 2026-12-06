@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" role="img" aria-labelledby="title description">
+<title id="title">Netly Digest</title><desc id="description">News and ideas across clinical data, operations, and racquet sports technology.</desc>
+<rect width="1920" height="1080" fill="#173b35"/>
+<circle cx="1700" cy="120" r="430" fill="none" stroke="#42665a" stroke-width="2"/>
+<circle cx="1700" cy="120" r="330" fill="none" stroke="#42665a" stroke-width="2"/>
+<text x="125" y="175" fill="#f7f7f3" font-family="Georgia,serif" font-size="64">Nētly <tspan font-family="Arial,sans-serif" font-size="37">AI</tspan></text>
+<text x="125" y="420" fill="#e5ad42" font-family="Arial,sans-serif" font-size="36" letter-spacing="8">IDEAS WORTH FOLLOWING</text>
+<text x="115" y="620" fill="#f7f7f3" font-family="Georgia,serif" font-size="195">Netly Digest</text>
+<path d="M125 730H1785" stroke="#6d8c7c"/>
+<g fill="#e7ece1" font-family="Arial,sans-serif" font-size="39"><text x="125" y="845">Clinical data</text><text x="675" y="845">Operations</text><text x="1220" y="845">Racquet sports</text></g>
+<text x="125" y="990" fill="#c1d0c0" font-family="Arial,sans-serif" font-size="29">netly.ai/digest</text>
+</svg>
