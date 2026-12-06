@@ -1,0 +1,74 @@
+{
+  "$id": "netly.analytics.events.v1",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "events": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "control_id": {
+            "pattern": "^[a-z0-9][a-z0-9._:/-]{0,119}$",
+            "type": "string"
+          },
+          "control_kind": {
+            "enum": [
+              "button",
+              "link"
+            ]
+          },
+          "event_id": {
+            "pattern": "^[a-f0-9]{32}:[1-9][0-9]{0,9}$",
+            "type": "string"
+          },
+          "language": {
+            "enum": [
+              "en",
+              "ne",
+              "und"
+            ]
+          },
+          "occurred_at": {
+            "format": "date-time",
+            "type": "string"
+          },
+          "page_path": {
+            "maxLength": 240,
+            "type": "string"
+          },
+          "sequence": {
+            "maximum": 2147483647,
+            "minimum": 1,
+            "type": "integer"
+          },
+          "session_id": {
+            "pattern": "^[a-f0-9]{32}$",
+            "type": "string"
+          }
+        },
+        "required": [
+          "control_id",
+          "control_kind",
+          "event_id",
+          "language",
+          "occurred_at",
+          "page_path",
+          "sequence",
+          "session_id"
+        ],
+        "type": "object"
+      },
+      "maxItems": 50,
+      "minItems": 1,
+      "type": "array"
+    },
+    "schema_version": {
+      "const": "netly.analytics.events.v1"
+    }
+  },
+  "required": [
+    "schema_version",
+    "events"
+  ],
+  "type": "object"
+}

@@ -1,0 +1,34 @@
+{
+  "fields": {
+    "activations": "COUNT(*) over accepted distinct event identities, grouped by the documented control key.",
+    "control_id": "Semantic stable ID; e.g. nav.digest, filter.netly-registry, language.np. Fallbacks are deterministic hashes of safe DOM/route structure, never labels.",
+    "control_kind": "button or link. Roles, submit inputs, summaries and switches map to button.",
+    "event_id": "Idempotency identity: random document activation-session ID plus monotonic sequence; retained unchanged for retry.",
+    "language": "Document language when activation occurred: en, ne, or und.",
+    "occurred_at": "Browser-reported UTC time, normalized; not authoritative for sequencing across tabs.",
+    "page_path": "Public URL pathname only; query strings and fragments are excluded.",
+    "received_at": "Collector-assigned UTC receipt time. It is the authoritative observed ingestion time.",
+    "sequence": "Positive monotonic integer within the document activation session; queued records persist their sequence across navigation.",
+    "session_id": "Fresh random 128-bit document activation-session ID; not a user, tab, or unique-person identifier."
+  },
+  "schema_version": "netly.analytics.dictionary.v1",
+  "semantics": {
+    "browser_capture": "trusted click on a button or link, including keyboard activation; middle-button links use auxclick",
+    "client_time": "UTC browser-reported occurrence time; descriptive and not trusted as a server clock",
+    "control_key": [
+      "page_path",
+      "control_id",
+      "control_kind"
+    ],
+    "control_labels": "not collected; semantic control IDs remain stable across language changes",
+    "counting_unit": "accepted unique ui.activate event",
+    "coverage": "accepted delivered events only; blocking, privacy preferences, offline queues, or queue limits can reduce coverage",
+    "deduplication": "event_id = activation-session ID + ':' + decimal sequence; retries retain original IDs and do not increment counters",
+    "event_type": "ui.activate",
+    "identity": "random document activation-session IDs are not people, accounts, leads, or unique visitors",
+    "privacy": "no IP addresses, user agents, referrers, input values, labels, URL queries, or URL fragments are persisted",
+    "public_summary": "aggregates only; raw event/session IDs remain in local owner exports",
+    "receipt_time": "UTC collector receipt time; used for summary windows",
+    "source_verification": "the browser filters isTrusted activations; server schema, identity, and origin checks are not cryptographic proof of human interaction"
+  }
+}

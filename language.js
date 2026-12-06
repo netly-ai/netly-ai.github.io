@@ -3,6 +3,8 @@
   'use strict';
 
   const np = {
+    'Digest': 'डाइजेस्ट',
+    'Analytics': 'एनालिटिक्स',
     'Skip to content': 'मुख्य सामग्रीमा जानुहोस्',
     'About': 'हाम्रोबारे',
     'Our approach': 'हाम्रो कार्यशैली',
@@ -243,7 +245,7 @@
     const locale = (navigator.language || '').toLowerCase();
     let zone = '';
     try { zone = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch (_) { /* Ignore unsupported timezone APIs. */ }
-    return zone === 'Asia/Kathmandu' || locale === 'ne' || locale.startsWith('ne-') || locale === 'en-np' ? 'np' : 'en';
+    return ['Asia/Kathmandu', 'Asia/Katmandu'].includes(zone) || locale === 'ne' || locale.startsWith('ne-') || locale === 'en-np' ? 'np' : 'en';
   };
 
   function translated(value, language) {

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" role="img" aria-labelledby="title description">
+<title id="title">नेट्ली डाइजेस्ट</title><desc id="description">News and ideas across clinical data, operations, and racquet sports technology.</desc>
+<rect width="1920" height="1080" fill="#173b35"/>
+<circle cx="1700" cy="120" r="430" fill="none" stroke="#42665a" stroke-width="2"/>
+<circle cx="1700" cy="120" r="330" fill="none" stroke="#42665a" stroke-width="2"/>
+<text x="125" y="175" fill="#f7f7f3" font-family="Noto Sans Devanagari,Lohit Devanagari,serif" font-size="64">Nētly <tspan font-family="Noto Sans Devanagari,Lohit Devanagari,sans-serif" font-size="37">AI</tspan></text>
+<text x="125" y="420" fill="#e5ad42" font-family="Noto Sans Devanagari,Lohit Devanagari,sans-serif" font-size="36" letter-spacing="8">पछ्याउन योग्य विचारहरू</text>
+<text x="115" y="620" fill="#f7f7f3" font-family="Noto Sans Devanagari,Lohit Devanagari,serif" font-size="195">नेट्ली डाइजेस्ट</text>
+<path d="M125 730H1785" stroke="#6d8c7c"/>
+<g fill="#e7ece1" font-family="Noto Sans Devanagari,Lohit Devanagari,sans-serif" font-size="39"><text x="125" y="845">क्लिनिकल तथ्याङ्क</text><text x="675" y="845">सञ्चालन</text><text x="1220" y="845">र्‍याकेट खेल</text></g>
+<text x="125" y="990" fill="#c1d0c0" font-family="Noto Sans Devanagari,Lohit Devanagari,sans-serif" font-size="29">netly.ai/digest</text>
+</svg>
